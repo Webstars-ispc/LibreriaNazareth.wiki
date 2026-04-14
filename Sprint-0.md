@@ -34,28 +34,28 @@
 Durante este sprint...
 
 **Logros del Sprint**
-Durante este sprint se realizaron los siguientes incrementos:
+Durante este sprint se realizaron los siguientes incrementos:  
 1.  
-1. 
-1. 
-1. 
-1. 
-1. 
+1.   
+1.  
+1.  
+1.  
+1.  
 
 **Demostraciones**
-Durante la reunión de revisión del sprint, se realizaron demostraciones de las siguientes características implementadas:
-1. 
-1. 
+Durante la reunión de revisión del sprint, se realizaron demostraciones de las siguientes características implementadas:  
+1.  
+1.  
 
 **Feedback**
 Durante la revisión del sprint, se recibió feedback ... por parte de ... 
 
- **Próximos Pasos:**
-1. 
-1. 
-1. 
-1. 
+ **Próximos Pasos:**  
+1.  
+1.  
+1.  
+1.  
 
 
- **Conclusiones**
+ **Conclusiones**  
 En rasgos generales, el sprint fue ....
