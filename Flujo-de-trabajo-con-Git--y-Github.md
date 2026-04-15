@@ -45,4 +45,4 @@ git push origin mi-rama
 | `update` | Actualizar algo | `update: dependencias` |
 | `delete` | Borrar algo | `delete: imports no usados` |
 | `docs` | Actualizar documentación | `docs: agregar diagrama de base de datos` |
-| `revert` | Deshacer un commit anterior | revert: volver login anterior |
+| `revert` | Deshacer un commit anterior | `revert: volver login anterior` |
