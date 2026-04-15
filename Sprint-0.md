@@ -7,7 +7,7 @@
 * 
 
 
-## 💻 REUNIONES/ DAYLY:
+## 💻 REUNIONES/ DAILY:
 ### 📅Reunion de Equipo del 00/4:
 
 
