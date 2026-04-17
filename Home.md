@@ -1,18 +1,11 @@
 #  1. Visión general del proyecto
-El sistema de **XXXXXXXXXXXXX** es una plataforma web diseñada para facilitar a los usuarios.... 
+El sistema de **Libreria Nazareth** es una plataforma web diseñada para facilitar a los usuarios registro, precios, stock y ventas de productos. 
 
 ***
-## 1.1 ¿De que trata el proyecto?
-Este proyecto es la continuación del sistema de biblioteca que desarrollamos el año pasado. En primer año construimos una versión funcional usando HTML, CSS, JavaScript, Python y MySQL. Este año vamos a migrar ese mismo sistema a un stack más profesional: Angular, TypeScript, Node.js, Django y MySQL.
+## 1.1 ¿De qué trata el proyecto?
+Este proyecta utiliza  HTML, CSS, JavaScript, Python, Angular, TypeScript, Node.js, Django y MySQL.
 
-## 1.2 ¿Por qué cambiamos de tecnologías?  
-| Tecnologías 1ra etapa | Tecnologías 2da etapa | ¿Por qué el cambio? |  
-| --- | --- | --- |  
-| HTML/CSS/JS | Angular + TypeScript | Mejor organización del código y reutilizacion de componentes |  
-| Python | Node.js + Django | Responsabilidades separadas: Node (busquedas rapidas), Django (base de datos, admin, api) |  
-| Consultas Sql directas | MySQL + Django | Facilita trabajar con la base de datos | 
-
-## 1.3 Stack tecnologico
+## 1.2 Stack tecnológico
 ### Primera Etapa (Frontend) 
 * **HTML:** Estructura básica de la página web. 
 * **CSS:** Estilos para la presentación y el diseño. 
@@ -46,7 +39,7 @@ Este proyecto es la continuación del sistema de biblioteca que desarrollamos el
 |   (Puerto xxxx)|          |   (Puerto xxxx)|
 +-------+--------+          +-------+--------+
 peticiones rápidas          lógica compleja y seguridad
-(busquedas)                 (pagos, actualizacion stock)
+(búsquedas)                 (pagos, actualización stock)
         |                           |
         | (ambos leen/escriben)     |
         |                           |
@@ -70,17 +63,11 @@ peticiones rápidas          lógica compleja y seguridad
 
 
 # 4.  DOCUMENTO IEEE-830
-En este apartado proporcionaremos los Requisitos del sistema xxxxx mediante el 
+En este apartado proporcionaremos los Requisitos del sistema  mediante el 
 [Documento ieee-830](url)  
  
 
-# 5. FrontEnd
-Toda la informacion requerida sobre el FrontEnd de nuestra aplicación se encuentra en [README FRONTEND](url)  
-
-# 6. BackEnd
-Toda la informacion requerida sobre el BackEnd de nuestra aplicación se encuentra en [README BACKEND](url)  
-
-# 7. Miembros del equipo:
+# 5. Miembros del equipo:
 | **Scrum Master** | Github |
 | --- | --- |
 | Anabella | [usuario de github](url) |
@@ -88,8 +75,8 @@ Toda la informacion requerida sobre el BackEnd de nuestra aplicación se encuent
 | **Developer Team** | Github |
 | --- | --- |
 | Franco | [FrancoTrivini](https://github.com/FrancoTrivini) |
-| Sofia | [claudiafarias](https://github.com/claudiafarias2022) |
-| Claudia | [usuario de github](url) |
+| Claudia | [claudiafarias](https://github.com/claudiafarias2022) |
+|Sofia | [usuario de github](url) |
 | Jesica | [usuario de github](url) |
 | Gabriel | [usuario de github](url) |
 
