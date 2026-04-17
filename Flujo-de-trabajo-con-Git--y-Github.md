@@ -41,7 +41,7 @@ git push origin mi-rama
 | `fix` | Corregir un error | `fix: error al conectar Node con MySQL` |
 | `style` | Cambios de formato (espacios, indentación) | `style: ordenar imports` |
 | `refactor` | Mejorar código sin cambiar funcionalidad | `refactor: simplificar función de búsqueda` |
-| `add` | Agregar algo nuevo| `add: filtros al componente de busqueda` |
+| `chore` | Tareas de construcción, herramientas o librerías | `chore: instalacion Angular` |
 | `update` | Actualizar algo | `update: dependencias` |
 | `delete` | Borrar algo | `delete: imports no usados` |
 | `docs` | Actualizar documentación | `docs: agregar diagrama de base de datos` |
