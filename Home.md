@@ -87,8 +87,8 @@ Toda la informacion requerida sobre el BackEnd de nuestra aplicación se encuent
 
 | **Developer Team** | Github |
 | --- | --- |
-| Franco | [usuario de github](url) |
-| Sofia | [usuario de github](url) |
+| Franco | [FrancoTrivini](https://github.com/FrancoTrivini) |
+| Sofia | [claudiafarias](https://github.com/claudiafarias2022) |
 | Claudia | [usuario de github](url) |
 | Jesica | [usuario de github](url) |
 | Gabriel | [usuario de github](url) |
