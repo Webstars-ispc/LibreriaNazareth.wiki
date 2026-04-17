@@ -10,6 +10,7 @@ Este proyecta utiliza  HTML, CSS, JavaScript, Python, Angular, TypeScript, Node.
 * **HTML:** Estructura básica de la página web. 
 * **CSS:** Estilos para la presentación y el diseño. 
 * **JavaScript:** Funcionalidades interactivas para el usuario. 
+* **Bootstrap:** Interfaces web responsivas.
 
 ### Segunda Etapa (Frontend y Backend) 
 * **TypeScript:** Mejora la calidad del código y la productividad en el desarrollo. JavaScript con tipos.
