@@ -77,7 +77,7 @@ En este apartado proporcionaremos los Requisitos del sistema  mediante el
 | --- | --- |
 | Franco | [FrancoTrivini](https://github.com/FrancoTrivini) |
 | Claudia | [claudiafarias](https://github.com/claudiafarias2022) |
-|Sofia | [usuario de github](url) |
+|Sofia | [SOFILEDESMA](https://github.com/SOFILEDESMA)|
 | Jesica | [usuario de github](url) |
 | Gabriel | [usuario de github](url) |
 
