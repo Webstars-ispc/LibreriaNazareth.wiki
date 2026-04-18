@@ -65,7 +65,7 @@ peticiones rápidas          lógica compleja y seguridad
 
 # 4.  DOCUMENTO IEEE-830
 En este apartado proporcionaremos los Requisitos del sistema  mediante el 
-[Documento ieee-830](url)  
+[Documento ieee-830](https://docs.google.com/document/d/13waxjjau19He0DEQoe5rO1wuq9TEAJR0/edit?usp=sharing&ouid=110424013422519258081&rtpof=true&sd=true)  
  
 
 # 5. Miembros del equipo:
