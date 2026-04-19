@@ -8,18 +8,20 @@
 
 
 ## 💻 REUNIONES/ DAILY:
-### 📅Reunion de Equipo del 00/4:
+22/03 – Creación del grupo
 
+* Participantes: todos los integrantes  
+* Temas: organización inicial y asignación de roles
 
-### 📅Reunion del Equipo 00/4:
+11/04 – Reunión con el cliente
 
+* Participantes: equipo \+ cliente  
+* Temas: detección del problema y necesidades del negocio
 
-### 📅Reunion del Equipo 00/4:
+12/04 – Reunión del equipo
 
-
-### 📅Reunion del Equipo 00/4:
-
-
+* Participantes: todos los integrantes  
+* Temas: definición de la solución y planificación del desarrollo
 
 ## 💡 SPRINT RETROSPECTIVE:
 * 
