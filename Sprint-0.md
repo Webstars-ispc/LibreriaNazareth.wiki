@@ -1,22 +1,20 @@
 ## 🔰 PLANNING 
 **FECHA 00/04/2026**
-* Formamos un nuevo grupo con 6 integrantes.  
-* Decidimos ...
-* Se creo una nueva organizacion, repositorio y proyecto.
-* Dividimos tareas para realizar ....
-* 
-
+* División de tares
+* Completar la documentación
+* Completar la base de datos y las pagina de frontend
+* Poner al día la wiki 
 
 ## 💻 REUNIONES/ DAILY:
-22/03 – Creación del grupo
+4/5 – Documentación
 
-* Participantes: todos los integrantes  
-* Temas: organización inicial y asignación de roles
+* Participantes: Claudia y Ana
+* Temas: empezar a redactar la información para completar la documentación pedida para el sprint 1
 
-11/04 – Reunión con el cliente
+5/05 – Reunión con el cliente
 
-* Participantes: equipo \+ cliente  
-* Temas: detección del problema y necesidades del negocio
+* Participantes: Ana y Claudia
+* Temas: Empezar a trabajar en la base de datos para completar los requerimientos del Sprint 1
 
 12/04 – Reunión del equipo
 
