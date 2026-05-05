@@ -1,25 +1,25 @@
 ## 🔰 PLANNING 
 **FECHA 00/04/2026**
-* Formamos un nuevo grupo con 6 integrantes.  
-* Decidimos ...
-* Se creo una nueva organizacion, repositorio y proyecto.
-* Dividimos tareas para realizar ....
-* 
-
+* División de tares
+* Completar la documentación
+* Completar la base de datos y las pagina de frontend
+* Poner al día la wiki 
 
 ## 💻 REUNIONES/ DAILY:
-### 📅Reunion de Equipo del 00/4:
+4/5 – Documentación
 
+* Participantes: Claudia y Ana
+* Temas: empezar a redactar la información para completar la documentación pedida para el sprint 1
 
-### 📅Reunion del Equipo 00/4:
+5/05 – Reunión con el cliente
 
+* Participantes: Ana y Claudia
+* Temas: Empezar a trabajar en la base de datos para completar los requerimientos del Sprint 1
 
-### 📅Reunion del Equipo 00/4:
+12/04 – Reunión del equipo
 
-
-### 📅Reunion del Equipo 00/4:
-
-
+* Participantes: todos los integrantes  
+* Temas: definición de la solución y planificación del desarrollo
 
 ## 💡 SPRINT RETROSPECTIVE:
 * 
