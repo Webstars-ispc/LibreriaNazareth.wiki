@@ -1,6 +1,6 @@
 ## 🔰 PLANNING 
 **FECHA 00/04/2026**
-* División de tares
+* División de tareas
 * Completar la documentación
 * Completar la base de datos y las pagina de frontend
 * Poner al día la wiki 
@@ -20,6 +20,15 @@
 
 * Participantes: todos los integrantes  
 * Temas: definición de la solución y planificación del desarrollo
+
+07/05 – Reunión Integrantes
+
+* Participantes:Ana, Claudia  
+* Temas: Correcciones y creación del CRUD.
+
+
+
+
 
 ## 💡 SPRINT RETROSPECTIVE:
 * 
