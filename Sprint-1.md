@@ -21,6 +21,11 @@
 * Participantes: todos los integrantes  
 * Temas: definición de la solución y planificación del desarrollo
 
+05/05 - Reunión Integrantes
+
+* Participantes: Gabriel, Franco
+* Temas: Frontend, tareas a desarrollar, elección de estilos, creación de componentes.
+
 07/05 – Reunión Integrantes
 
 * Participantes:Ana, Claudia  
