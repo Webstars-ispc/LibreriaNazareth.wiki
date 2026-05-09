@@ -1,12 +1,12 @@
 ## 🔰 PLANNING 
-**FECHA 00/04/2026**
-* División de tareas
-* Completar la documentación
-* Completar la base de datos y las pagina de frontend
-* Poner al día la wiki 
+**FECHA 3/05/2026**
+* Revision del Sprint anterior
+* Compartir informacion nuevo sobre el proyecto
+* Aclarar puntos para trabajar mejor
+* Se subdivide el grupo para trabajar FrontEnd y Backend
 
 ## 💻 REUNIONES/ DAILY:
-4/5 – Documentación
+4/05 – Documentación
 
 * Participantes: Claudia y Ana
 * Temas: empezar a redactar la información para completar la documentación pedida para el sprint 1
@@ -15,11 +15,6 @@
 
 * Participantes: Ana y Claudia
 * Temas: Empezar a trabajar en la base de datos para completar los requerimientos del Sprint 1
-
-12/04 – Reunión del equipo
-
-* Participantes: todos los integrantes  
-* Temas: definición de la solución y planificación del desarrollo
 
 05/05 - Reunión Integrantes
 
@@ -31,7 +26,10 @@
 * Participantes:Ana, Claudia  
 * Temas: Correcciones y creación del CRUD.
 
+9/05 - Reunión Integrantes
 
+*Participantes: Jesica, Sofia
+*Temas: Revision de Documentacion, Trello y Wiki
 
 
 
