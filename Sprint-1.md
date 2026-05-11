@@ -31,6 +31,10 @@
 * Participantes: Jesica, Sofia  
 * Temas: Revision de Documentacion, Trello y Wiki  
 
+10/05  Reunión Integrantes
+
+* Participantes: Gabriel, Franco
+* Temas: Frontend, revisión del login, home y about. Correcciones y pautas de trabajo.
 
 
 ## 💡 SPRINT RETROSPECTIVE:
