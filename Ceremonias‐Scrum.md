@@ -1,8 +1,8 @@
-# 6. Ceremonias de Scrum
+# 🤝 Ceremonias Scrum
 
-Registro de las instancias de coordinación del equipo *Webstars*.
+Para este proyecto de la Librería Nazareth, seguimos el marco de trabajo Scrum con las siguientes ceremonias:
 
-* *Sprint Planning:* Reunión al inicio del Sprint para definir qué tareas del backlog se van a realizar.
-* *Daily Stand-up:* Encuentro diario de 15 minutos para comentar qué se hizo, qué se va a hacer y si hay bloqueos.
-* *Sprint Review:* Presentación de los avances terminados al final del Sprint.
-* *Sprint Retrospective:* Reunión interna para analizar qué salió bien y qué aspectos del trabajo en equipo se pueden mejorar.
+* *Sprint Planning:* Definimos las tareas prioritarias del backlog al inicio de cada semana.
+* *Daily Meet:* Reuniones breves de sincronización para comentar qué hicimos, qué haremos y si hay bloqueos.
+* *Sprint Review:* Presentación de los incrementos de código (Frontend/Backend) al equipo.
+* *Sprint Retrospective:* Espacio de reflexión para mejorar nuestros procesos de comunicación y desarrollo.
