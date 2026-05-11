@@ -1,9 +1,9 @@
 # Wiki: Librería Nazareth
 
-## 📑 Tabla de Contenidos
-* [1. Requerimientos Refinados](Requerimientos)
-* [2. Historias de Usuario](Historias-de-Usuario)
-* [3. Ceremonias Scrum](Ceremonias-Scrum)
+## ## 📍 Tabla de Contenidos
+* [[1. Requerimientos Refinados|Requerimientos-Refinados]]
+* [[2. Historias de Usuario|Historias-de-Usuario]]
+* [[3. Ceremonias Scrum|Ceremonias-Scrum]]
 
 ---
 #  1. Visión general del proyecto
