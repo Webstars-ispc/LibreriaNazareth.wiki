@@ -1,10 +1,8 @@
-# 5. Historias de Usuario
-Lista completa y refinada de las funcionalidades desde la perspectiva del usuario.
+# 📖 Historias de Usuario (Backlog)
 
-| ID | Historia de Usuario | Prioridad |
-| :--- | :--- | :--- |
-| *HU01* | Como vendedor, quiero registrar una venta para que el stock se descuente automáticamente. | Alta |
-| *HU02* | Como administrador, quiero cargar nuevos productos al catálogo para mantener los precios actualizados. | Alta |
-| *HU03* | Como vendedor, quiero buscar libros por nombre o categoría para atender rápido al cliente. | Media |
-| *HU04* | Como administrador, quiero visualizar reportes de ventas para controlar la caja del día. | Media |
-| *HU05* | Como sistema, debo alertar cuando un producto tenga poco stock para reponerlo a tiempo. | Media |
+A continuación, se listan las principales historias que guían el desarrollo del sistema:
+
+1. *Como Cliente*, quiero registrarme en la plataforma para poder realizar compras.
+2. *Como Cliente*, quiero filtrar productos por categoría para encontrar rápido lo que necesito.
+3. *Como Administrador*, quiero poder modificar el stock de un producto para mantener el inventario al día.
+4. *Como Vendedor*, quiero visualizar el historial de ventas para llevar un control diario.
