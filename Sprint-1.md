@@ -37,6 +37,11 @@
 * Temas: Frontend, revisión del login, home y about. Correcciones y pautas de trabajo.
 
 
+13/05  Reunión Integrantes
+
+* Participantes: Ana y Clau
+* Temas: Deploy en netlify. Frontend: Form de carga de productos
+
 ## 💡 SPRINT RETROSPECTIVE:
 * 
 * 
