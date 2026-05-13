@@ -3,7 +3,7 @@
 Los requerimientos definen las funciones y restricciones del sistema para asegurar la calidad del software de la *Librería Nazareth*.
 
 ### Documentación Completa
-* [Enlace al Documento IEEE-830](https://docs.google.com/document/d/13waxjjau19He0DEQoe5rO1wuq9TEAJR0/edit)
+* [Enlace al Documento IEEE-830](https://docs.google.com/document/d/14XwB_-YBHtbZAvjG9uZe9qMHSx0mbX-b/edit)
 
 ### Requerimientos Funcionales (RF)
 * *RF01:* El sistema debe permitir el registro de nuevos usuarios con nombre, email y contraseña hasheada.  
