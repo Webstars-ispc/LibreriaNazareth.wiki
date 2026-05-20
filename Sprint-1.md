@@ -42,7 +42,7 @@
 * Participantes: Ana y Clau
 * Temas: Deploy en netlify. Frontend: Form de carga de productos
 
-13/05  Reunión Integrantes
+20/05  Reunión Integrantes
 
 * Participantes: Ana y Clau
 * Temas: menú básico principal y formulario de carga de productos
