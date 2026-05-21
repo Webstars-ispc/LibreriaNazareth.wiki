@@ -6,21 +6,21 @@ Los requerimientos definen las funciones y restricciones del sistema para asegur
 * [Enlace al Documento IEEE-830](https://docs.google.com/document/d/14XwB_-YBHtbZAvjG9uZe9qMHSx0mbX-b/edit)
 
 ### Requerimientos Funcionales (RF)
-* *RF01:* El sistema debe permitir el registro de nuevos usuarios con nombre, email y contraseña hasheada.  
-* *RF02:* El sistema debe permitir el login con email y contraseña.  
-* *RF03:* El sistema debe permitir dar de alta, editar y eliminar (baja lógica) productos del inventario.  
-* *RF04:* El sistema debe registrar movimientos de entrada y salida indicando cantidad, motivo y fecha.  
-* *RF05:* El sistema debe mostrar un panel de alertas con los productos cuyo stock sea igual o inferior al stock mínimo configurado.  
-* *RF06:* El sistema debe permitir la búsqueda de productos por nombre, marca, precio.
-* *RF07:* El sistema debe generar un reporte de movimientos filtrable por rango de fechas.
-* *RF08:* El sistema debe permitir exportar el reporte de movimientos a formato CSV.
-* *RF09:* El sistema debe registrar log de acciones relevantes (quién, qué, cuándo).
-* *RF10:* El sistema podría enviar notificaciones por email al administrador cuando haya alertas de stock.
 
-### Requerimientos No Funcionales (RNF)
-* *RNF01:* Las páginas deben cargar en menos de 3 segundos con una conexión de 10 Mbps y hasta 500 productos en el inventario.
-* *RNF02:* Las contraseñas deben almacenarse con hashing bcrypt (cost factor ≥10). Las rutas protegidas deben rechazar solicitudes sin JWT válido devolviendo HTTP 401.
-* *RNF03:* Un usuario sin capacitación previa debe poder registrar un movimiento de stock en menos de 3 minutos tras leer el manual de una página.
-* *RNF04:* El sistema debe funcionar correctamente en Chrome 110+, Firefox 110+ y Edge 110+ tanto en desktop (1280px+) como en tablet (768px+).
-* *RNF05:* El servicio debe tener una disponibilidad del 95% en horario laboral (lunes a sábado, 8:00-20:00 hs).
-* *RNF06:* El código debe estar documentado con comentarios en funciones complejas y seguir la estructura de carpetas definida en el README del repositorio.
+# Requerimientos Funcionales
+
+| ID | Nombre | Descripción | Prioridad | Estado | Módulo |
+| ----- | ----- | ----- | :---: | :---: | ----- |
+| **`RF-01`** | **Registro de productos** | El sistema debe permitir registrar productos con nombre, descripción, precio de costo, precio de venta, marca,rubro y stock disponible. | **Alta** | Pendiente | Catálogo |
+| **`RF-02`** | **Escaneo de código de barras** | El sistema debe permitir cargar y buscar productos escaneando el código de barras con la cámara del dispositivo móvil. | **Alta** | Pendiente | Catálogo |
+| **`RF-03`** | **Búsqueda y filtros de productos** | El sistema debe ofrecer un buscador por nombre o código y filtros por rubro, rango de precio y disponibilidad de stock. | **Alta** | Pendiente | Catálogo |
+| **`RF-04`** | **Actualización masiva de precios** | El sistema debe permitir actualizar el precio de uno o varios productos simultáneamente, aplicando porcentaje o valor fijo a una selección o categoría completa. | **Alta** | Pendiente | Catálogo |
+| **`RF-05`** | **Registro de ventas** | El sistema debe registrar cada venta, descontando el stock de los productos vendidos automáticamente y generando un comprobante con fecha, productos y total. | **Alta** | Pendiente | Ventas |
+
+# Requerimientos No funcionales 
+
+| ID | Nombre | Descripción | Categoría | Criterio de aceptación |
+| ----- | ----- | ----- | :---: | ----- |
+| **`RNF-01`** | **Usabilidad** | La interfaz debe ser intuitiva y simple, orientada a usuarios sin formación técnica. | **Usabilidad** | Un trabajador nuevo debe poder operar el sistema sin asistencia en menos de 10 minutos de capacitación inicial. |
+| **`RNF-02`** | **Rendimiento** | Las búsquedas y filtros deben devolver resultados de forma rápida incluso con catálogos grandes. | **Rendimiento** | Resultados de búsqueda en menos de 2 segundos con un catálogo de hasta 5.000 productos. |
+| **`RNF-03`** | **Compatibilidad móvil** | El sistema debe funcionar correctamente en dispositivos móviles para habilitar el escaneo de códigos de barras. | **Portabilidad** | Funcionalidad completa verificada en Android 10+ e iOS 14+ usando Chrome y Safari. |
