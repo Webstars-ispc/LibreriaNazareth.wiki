@@ -24,7 +24,7 @@
 07/05 – Reunión Integrantes
 
 * Participantes:Ana, Claudia  
-* Temas: Correcciones y creación del CRUD.DER y Modelo Relacional.
+* Temas: Correcciones y creación del CRUD. DER y Modelo Relacional.
 
 09/05 - Reunión Integrantes
 
@@ -36,6 +36,10 @@
 * Participantes: Gabriel, Franco
 * Temas: Frontend, revisión del login, home y about. Correcciones y pautas de trabajo.
 
+11/05  Reunión Integrantes
+
+* Participantes: Todos los integrantes.
+* Tema: Revisión de la tarea antes de la entrega.
 
 13/05  Reunión Integrantes
 
@@ -48,19 +52,23 @@
 * Temas: menú básico principal y formulario de carga de productos
 
 ## 💡 SPRINT RETROSPECTIVE:
+
 * ¿Qué funcionó bien?: Se mantiene la comunicación grupal y la proactividad en la división de tareas.
-*¿Qué no funcionó tan bien?: Al ser una nueva arquitectura de trabajo costó la implementación de las funcionalidades requeridas.
 
-*Aprendizaje:en la división de trabajo se hace indispensable la reunión grupal para la retroalimentación de las tareas realizadas.
+* ¿Qué no funcionó tan bien?: Al ser una nueva arquitectura de trabajo costó la implementación de las funcionalidades requeridas.
 
-*Acciones de mejora para el próximo Sprint: Planeación de las daylis con mayor flexibilidad horaria.
+* Aprendizaje:en la división de trabajo se hace indispensable la reunión grupal para la retroalimentación de las tareas realizadas.
+
+* Acciones de mejora para el próximo Sprint: Planeación de las daylis con mayor flexibilidad horaria.
 
 
 ## 🌟SPRINT REVIEW
+
 **Introducción**
 Durante este sprint se logró aplicar la arquitectura de Angular con las funcionalidades requeridas.
 
 **Logros del Sprint**
+
 Durante este sprint se realizaron los siguientes incrementos:  
 1.Se crearon las páginas Home, Quiénes somos y en el panel de control los roles.  
 2. Operaciones CRUD.  
@@ -68,6 +76,7 @@ Durante este sprint se realizaron los siguientes incrementos:
 4.Se refinaron las Historias dd Usuarios.   
 
 **Demostraciones**
+
 Durante la reunión de revisión del sprint, se realizaron demostraciones de las siguientes características implementadas:  
 1.  
 1.  
