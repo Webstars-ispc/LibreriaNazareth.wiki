@@ -7,13 +7,12 @@ Para este proyecto de la Librería Nazareth, seguimos el marco de trabajo Scrum 
 * *Sprint Review:* Presentación de los incrementos de código (Frontend/Backend) al equipo.
 * *Sprint Retrospective:* Espacio de reflexión para mejorar nuestros procesos de comunicación y desarrollo.
 
-**Indice de Sprints**
+## Indice de Sprints
 1. [Sprint 0](#Sprint-0)
 2. [Sprint 1](#Sprint-1)
 3. [Sprint 2](#Sprint-2)
 
 ***
-
 
 ## SPRINT 0
 ### PLANNING
@@ -68,6 +67,10 @@ Desarrollo de Software:
 
 Descripción proyecto: Logrado. Instrucciones de instalación: Logrado. Uso básico en ejecución backEnd/FrontEnd: Logrado. Lista de requerimientos: Reveer criterio de aceptación. Chequear la categoría con el tipo de requerimiento. Repositorio en Git. Van a entregar un repositorio por cada versión??? Revisar
 
+
+***
+
+
 ## SPRINT 1
 ### PLANNING
 FECHA 03/05/2026
@@ -120,20 +123,119 @@ FECHA 03/05/2026
 * Acciones de mejora para el próximo Sprint: Planeación de las daylis con mayor flexibilidad horaria.
 
 ### SPRINT REVIEW
+Durante este sprint se realizaron los siguientes incrementos:
+
+Backend:
+* Configuración inicial de Django Rest Framework.
+* Modelos creados: Marca, Producto, Rubro.
+* Endpoints básicos de prueba.
+* Archivo requirements.txt con dependencias.
+* Uso de .env para variables de entorno (con ejemplo).
+
+Frontend:
+* Proyecto Angular con estructura de carpetas modular.
+* Componentes: Home, Dashboard(no funcional todavia), Quiénes somos.
+* Sistema de ruteo funcional (navegación, ruta por defecto).
+* Data binding y control de flujo implementados.
+* Buenas prácticas de HTML y CSS aplicadas.
 
 ### FEEDBACK
+Programación II:
+
+Diagrama Entidad-Relación (DER). En Proceso. Falta Cardinalidad, Hay Relación a Relación, debe ser Relación a Entidad.
+Modelo Relacional. En Proceso. No se sabe por la falta de cardinalidad, pero se estima de muchos a muchos, en ese caso falta tabla intermedia. Podria estar faltando Tablas.
+Script de la DB MySQL. En Proceso. No existe relación entre Usuario y Producto, que están evidenciados en DER y MR
+Django modelo. En Proceso. Esta faltando tablas (ademas de intermedias), las existentes son correctas.
+Django serializadores. Logrado. 
+Django endpoints / rutas locales (CRUD completas). En Proceso. Solo Marca, Producto y Rubro. La de Usuario, Grupo y Session estan mal referenciadas porque intenta utilizar las del sistema.
+Devolver los códigos de estado HTTP correspondientes (200, 201, 204, 400, 404). No evidencia (deja todo automático a Django)
+Nota:
+
+Falta en requirements modulo django-cors-headers.
+Las tablas Session, Usuarios y Rol, está utilizando las de Django que son django_session, auth_user, auth_group (no rol)
+
+Programación Web II:
+
+Estructura de carpetas modular. Logrado.
+Componentes (HOME, DASHBOARD, QUIENES SOMOS). En Proceso. Solo entregan componentes básicos. Faltan componentes relacionados a las vistas propias de la apliación. 
+Sistema de Ruteo. Permite Navegación. Incluye Ruta por defecto. Logrado. Todos deben entender el sistema de rutas SSR
+Data Binding y Control de Flujo. Logrado. 
+Formularios reactivos con validaciones básicas. No evidencia.
+Buenas Prácticas: HTML y CSS. Logrado.
+Observaciones. 1- Existen componentes con la propiedad standole en true. Esto no es requerido en la versión 21 de Angular. 
+
+Cuidado con el uso de la IA o copiado y pegado... Muchas veces la IA genera código obsoleto o no recomendado para la versión 21 de Angular. 
+
+Desarrollo de Software:
+
+Documentacion Proyecto: Logrado. Agregaría más información en la descripción de las dailies. 
+Ajustar y refinar los RF y RNF: Logrado.
+HU refinadas con CA en ISSUES y page WIKI: Logrado, pero olvodaron agregar las HU a las ISSUES.
+Wiki con secciones Home, Ceremonias, Actas, Documentacion: En las ceremonias scrum están incompletas y las actas deberían tener un apartado específico en donde se detallen las actividades de cada daily. En documentación falta enlace a documento de acuerdo a guía modelo.
+Mejoras en Readme: Logrado.
+GIT Workflow (main, release, develop)  Faltan release y develop.
+
+
+***
+
 
 ## SPRINT 2
 ### PLANNING
-
+**Fecha 24/5/26**
+* Revisión del feedback del Sprint 1.
+* Corrección del DER y modelo relacional (cardinalidades, relaciones directas, tabla intermedia muchos a muchos).
+* Planear la implementación de los modelos faltantes en Django (Usuario personalizado, relación con Producto, corrección de tablas de sesión y grupos).
+* Revisar endpoints CRUD completos para Usuario, Producto, Marca, Rubro y sus usos.
+* Revisar donde se implementarian los códigos de estado HTTP explícitos (200, 201, 204, 400, 404) en las vistas de Django.
+* Manejo de variables de entorno con .env considerando el entorno de cada compañero.
+* Chequear SS y formularios reactivos con validaciones.
+* Refinar las HU en Issues de GitHub para estre Sprint.
+* Revisar ramas existentes en github.
 
 ### REUNIONES DE EQUIPO
+26/05 – Reunión documentacion (Ana, Claudia)
+Temas: actualizar la documentacion existente, agregar enlace a documento según guía modelo.
 
+28/05 – Reunión frontend (Gabriel, Franco)
+Temas:  corregir formularios reactivos para carga de productos, estructura de componentes faltantes.
 
+30/05 – Reunión backend (Jesica, Sofía)
+Temas: corrección del DER para realizar implementación de tablas intermedias.
+
+01/06 – Reunión general
+Participantes: todos
+Temas: demostracion de lo que ha hecho cada equipo para ponernos al corriente de la situacion para luego no cometer errores a la hora de hacer pull request/merge
+
+04/06 – Reunión pre-entrega
+Participantes: todos
+Temas: revisión final de código, revision de errores, pull request mal hechos (se volvieron a traer cambios viejos), mostrar el proyecto funcionando, mostrar documentacion y realizar correciones, mostrar peticiones y respuestas en postman, aclarar puntos faltantes en el proyecto, conversamos sobre la presentacion del proyecto y la defensa. Conversamos posibles puntos a mejorar si tenemos tiempo antes de la defensa.
 
 ### SPRINT RETROSPECTIVE
+1. ¿Qué funcionó bien?
+La organización por subequipos (backend, frontend, documentación) permitió abordar en paralelo las múltiples correcciones requeridas. 
 
+2. ¿Qué no funcionó tan bien?
+La integración entre backend y frontend llevó más tiempo de lo previsto porque algunos cambios en los modelos requirieron ajustes en los servicios de Angular. Hubo que hacer varias correciones en la base de datos. Se produjeron muchas migraciones causando problemas en el codigo. 
+
+3. Aprendizaje:
+Es fundamental validar el diseño de la base de datos (cardinalidades, claves, tablas intermedias) con el cliente o profesor antes de codificar los modelos.
 
 ### SPRINT REVIEW
+Durante este sprint se realizaron los siguientes incrementos:
+
+Backend:
+* DER corregido con cardinalidades, relaciones directas entidad-entidad y tabla intermedia para muchos a muchos.
+* Modelo Relacional actualizado.
+* Modelos de Django: Usuario de django con email personalizado para iniciar sesion (en vez de username)
+* Endpoints CRUD completos para Usuario, Producto, Marca, Rubro con códigos HTTP explícitos.
+* Configuración de CORS y variables de entorno.
+
+Frontend:
+* Deshabilitado Server Side Rendering (SSR).
+* Formularios reactivos con validaciones (alta y edición de productos).
+* Componentes nuevos: menu. Muestra los productos y se puede modificar, eliminar, agregar nuevos productos una vez logueado.
+* Data binding y control de flujo correctamente implementados.
+* Eliminados componentes con standalone: true (no necesario en Angular 21).
 
 ### FEEDBACK
+Pendiente...
