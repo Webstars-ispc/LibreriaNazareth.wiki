@@ -35,14 +35,14 @@ Estructura: badge superior dorado → título grande → subtítulo → botones 
 * Border-radius de componentes: 4px (botones, inputs).
 
 ### 6. Reglas de Uso
-✅ Usar siempre los colores definidos en la paleta institucional.
-✅ Usar Playfair Display solo para títulos principales y el logo.
-✅ Usar Raleway para todo el resto del contenido.
-✅ Mantener el fondo azul marino (#161F48) como color dominante.
-✅ El dorado (#D2A047) es el color de acción: botones y CTAs.
-❌ No usar otros colores fuera de la paleta.
-❌ No usar Bootstrap ni otras librerías de estilos que pisen los estilos globales.
-❌ No cambiar los tamaños tipográficos definidos en este manual.
+✅ Usar siempre los colores definidos en la paleta institucional.  
+✅ Usar Playfair Display solo para títulos principales y el logo.  
+✅ Usar Raleway para todo el resto del contenido.  
+✅ Mantener el fondo azul marino (#161F48) como color dominante.  
+✅ El dorado (#D2A047) es el color de acción: botones y CTAs.  
+❌ No usar otros colores fuera de la paleta.  
+❌ No usar Bootstrap ni otras librerías de estilos que pisen los estilos globales.  
+❌ No cambiar los tamaños tipográficos definidos en este manual.  
 
 
 
