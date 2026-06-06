@@ -16,16 +16,19 @@ El sistema usa dos familias tipográficas complementarias importadas desde Googl
 <img width="635" height="295" alt="image" src="https://github.com/user-attachments/assets/c3ee1ffa-b98a-4a1e-bbd7-4cbcc1e48647" />
 
 ### 4. Componentes
-**4.1 Botón Primario**
-Fondo: #D2A047 | Texto: #161F48 | Padding: 14px 36px | Border-radius: 4px | Letra espaciada: 1.5px | Uppercase
-**4.2 Botón Secundario**
-Fondo: transparente | Texto: #E1C582 | Borde: 1px solid #284574 | Padding: 14px 28px | Border-radius: 4px | Uppercase
-**4.3 Header**
-Fondo: #161F48 | Altura: 70px | Padding: 0 60px | Border-bottom: 1px solid #284574
-Logo a la izquierda (Playfair Display). Navegación y botón a la derecha agrupados.
-**4.4 Hero**
-Fondo: #161F48 | Padding: 80px 60px | Min-height: 100vh
-Estructura: badge superior dorado → título grande → subtítulo → botones → stats en la parte inferior.
+**4.1 Botón Primario**  
+Fondo: #D2A047 | Texto: #161F48 | Padding: 14px 36px | Border-radius: 4px | Letra espaciada: 1.5px | Uppercase  
+
+**4.2 Botón Secundario**  
+Fondo: transparente | Texto: #E1C582 | Borde: 1px solid #284574 | Padding: 14px 28px | Border-radius: 4px | Uppercase  
+
+**4.3 Header**  
+Fondo: #161F48 | Altura: 70px | Padding: 0 60px | Border-bottom: 1px solid #284574  
+Logo a la izquierda (Playfair Display). Navegación y botón a la derecha agrupados.  
+
+**4.4 Hero**  
+Fondo: #161F48 | Padding: 80px 60px | Min-height: 100vh  
+Estructura: badge superior dorado → título grande → subtítulo → botones → stats en la parte inferior.  
 
 ### 5. Espaciado y Layout
 * Padding general de secciones: 80px vertical, 60px horizontal.
