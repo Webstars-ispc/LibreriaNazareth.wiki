@@ -1,19 +1,26 @@
 # Estructura de Branches 
 ```
-main (código que funciona y está probado: solo se sube 1 vez antes de finalizar el Sprint)
+main (versiones entregadas al profesor / producción)
   │
-  └── develop (dónde integramos todos los cambios que cada desarrollador hace)
+  └── develop (integración continua de TODAS las funcionalidades del sprint actual)
        │
-       ├── Jesica-Aramayo          # Jesica trabaja en Inicio de sesion
-       ├── Franco-Trivini          # Franco trabaja en Filtros
-       └── Claudia-Farias          # Claudia trabaja en Productos
-       └── Anabella-Medrano        # Anabella trabaja en Registro
-       └── Sofia-Ledesma           # Sofia trabaja en Api
-       └── Gabriel-Molina          # Gabriel trabaja en Pagina admin
+       └── release/nombre-sprint (se crea al FINAL del sprint para preparar la entrega)
+            │
+            └── feature/historia-de-usuario-N (ramas individuales por cada HU)
+            │
+            └── fix/descripcion (para modificacion se usan fix, improve, refactor, chore)
 ```
+## Nombre de ramas para modificaciones:
+| Tipo | Nombre de rama| Situación |  
+| --- | --- | --- |
+| fix/ | `fix/error-login` | Corregir algo en código ya entregado |
+| improve/ | `improve/filtros` | Mejorar una funcionalidad existente |
+| refactor/ | `refactor/conexion-bd` | Refactorizar código sin cambiar funcionalidad |
+| chore/ | `chore/actualizar-node` | Actualizar dependencias o documentación |
+
 
 # Flujo de trabajo Diario 
-**Antes de empezar a escribir codigo**  
+**Antes de empezar a trabajar en el codigo (apenas abris VS Code para realizar tu tarea)**  
 ```
 git checkout develop
 git pull origin develop
