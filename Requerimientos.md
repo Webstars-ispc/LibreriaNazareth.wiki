@@ -3,7 +3,7 @@
 Los requerimientos definen las funciones y restricciones del sistema para asegurar la calidad del software de la *Librería Nazareth*.
 
 ### Documentación Completa
-* [Enlace al Documento IEEE-830](https://docs.google.com/document/d/14XwB_-YBHtbZAvjG9uZe9qMHSx0mbX-b/edit)
+* [Enlace al Documento IEEE-830](https://docs.google.com/document/d/1N76YD0HSm_vWh4ksRFyyYSMxN-pXftJXXIFKDLIhgxo/edit?tab=t.343cldw2go0p)
 
 ### Requerimientos Funcionales (RF)
 
