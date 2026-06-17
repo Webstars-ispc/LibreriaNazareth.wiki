@@ -11,6 +11,7 @@ Para este proyecto de la Librería Nazareth, seguimos el marco de trabajo Scrum 
 1. [Sprint 0](#Sprint-0)
 2. [Sprint 1](#Sprint-1)
 3. [Sprint 2](#Sprint-2)
+4. [Post Sprint-2](#Post-Sprint-2)
 
 ***
 
@@ -239,3 +240,46 @@ Frontend:
 
 ### FEEDBACK
 Pendiente...
+
+
+## PERIODO DE AJUSTES FINALES (Post-Sprint 2)
+
+FECHA: 06/06/2026 - 17/06/2026
+
+Luego de la finalizacion del Sprint 2, el equipo dedicó un período a:
+- Corregir las observaciones de los profesores.
+- Implementar mejoras pendientes.
+- Limpieza de código.
+- Preparar el proyecto para la presentación final.
+
+### REUNIONES DE EQUIPO
+Debido a que algunos compañeros no logran levantar el proyecto por migraciones viejas, base de dato viejas y merges/pulls con conflictos decidimos continuar el desarrollo del proyecto en las 2 computadoras que funciona bien para no perder tiempo.   
+Todas las funcionalidades que se realizaron a partir de ahora en el proyecto fueron llevadas a cabo mediante reuniones meet. En cada reunion participan todos los miembros del equipo y realizamos el codigo de forma conjunta.   
+Una vez terminada la reunion, Jesica y Franco se encargan de probar las funcionalidades y cambios para ver si no hay errores.
+
+- **06/06**: Revisión general de las funcionalidades del proyecto. Empezar con la vista de roles Administrador y Empleado.
+- **11/06**: Corrección de CSS global y limpieza de estilos duplicados. Eliminar archivos residuales de SSR y spec.ts (no lo usamos para testing unitario por el momento). Empezamos con la funcionalidad "Gestionar equipo" para Administrador. Modificamos Guards para proteger rutas. 
+- **13/06**: Funcionalidad "Cargar Excel" donde se cargan los datos de los productos de forma masiva a nuestra base de datos. Agregar Filtro de Rubro y Marca segun excel de cliente.
+- **16/06**: Creación de componente "Volver" y página 404 personalizada. Comentar codigo de la funcionalidad "Ventas" ya que no llegamos a implementarla y no queremos mostrar codigo hardcodeado. "Ventas" queda pendiente de realizacion.
+- **17/06**: Merge a develop. Revisar Wiki. Preparación para la defensa oral. 
+
+### INCREMENTOS REALIZADOS
+**Backend:**
+- Vista `cargar_excel` para carga masiva de productos desde Excel.
+- Función `estandarizar` unificada para el texto en formulario de productos (mayúsculas, sin tildes).
+- Eliminación de modelos viejos (Usuario, Rol, Sesion) y `mi_proyecto/`.
+- Eliminación de archivos innecesarios (tests.py vacíos, SSR, server.ts, spec.ts).
+- Serializador `ProductoSerializer` mejorado: evita duplicados con `update_or_create` con la carga de productos.
+
+**Frontend:**
+- Componente reutilizable `Volver` para las distintas vistas de nuestro menu.
+- Página 404 personalizada.
+- Filtros de búsqueda por rubro y marca en el catálogo (con sugerencias automáticas).
+- Carga de Excel integrada en el catálogo.
+- Home diferenciado por roles: Administrador ve "Gestionar Equipo" (Crud usuarios), Empleado no.
+- CSS global unificado en `styles.css` (sin clases duplicadas).
+
+**Documentación:**
+- README actualizado con todas las funcionalidades.
+- Wiki completada con correcciones post-Sprint 2.
+- Diagramas actualizados (DER, MER, Diagrama de Clases).
